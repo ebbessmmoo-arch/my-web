@@ -2,7 +2,7 @@
 # 서민욱 연습장
 
 ## 1. 공개 주소
-[내 홈페이지 바로가기](https://ebbessmmmoo-arch.github.io/my-web/)
+[내 홈페이지 바로가기](https://ebbessmmoo-arch.github.io/my-web/)
 
 ## 2. 페이지 구성
 
