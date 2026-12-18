@@ -1,0 +1,55 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>미니게임</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>서민욱의 웹 연습장</h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">내 정보</a>
+      <a href="guestbook.html">방명록</a>
+      <a href="games.html">미니게임</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>🎮 미니게임</h2>
+    <div class="card">
+      <h3>✊ 가위바위보</h3>
+      <p>컴퓨터와 가위바위보 대결을 해보세요!</p>
+
+      <button onclick="playRPS('가위')">✌️ 가위</button>
+      <button onclick="playRPS('바위')">✊ 바위</button>
+      <button onclick="playRPS('보')">🖐️ 보</button>
+
+      <p id="rps-result">결과가 여기에 표시됩니다.</p>
+      <p id="rps-score">승리 0회 | 패배 0회 | 무승부 0회</p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ 반응속도 테스트</h3>
+      <p>초록색으로 바뀌면 빠르게 클릭하세요!</p>
+
+      <button onclick="startReaction()">테스트 시작</button>
+
+      <div id="reaction-box" class="reaction-box"
+           onclick="reactionClick()">
+        시작 버튼을 눌러주세요.
+      </div>
+
+      <p id="reaction-result">반응속도: -</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>수업용 연습 페이지</p>
+  </footer>
+</body>
+</html>
